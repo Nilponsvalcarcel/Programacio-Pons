@@ -11,7 +11,7 @@ M'agrada el futbol, soc del Barça.viag al gimnas encara que no m'agradi per cui
 ⚽🏋️
 
 ### Programes fets:
-1. MasterMind-->[text](https://nilponsvalcarcel.pyscriptapps.com/broad-silence/latest/)
+1. MasterMind-->[https://nilponsvalcarcel.pyscriptapps.com/broad-silence/latest/](https://nilponsvalcarcel.pyscriptapps.com/broad-silence/latest/)
 
 ![alt text](https://a.espncdn.com/i/teamlogos/soccer/500/83.png)
 
