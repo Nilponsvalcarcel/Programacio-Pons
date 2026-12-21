@@ -9,5 +9,5 @@ for n in numeros:
     else:
         comptador_senars += 1
 
-print(f"La suma dels parells és: {suma_parells}")
-print(f"Tota de numeros totals: {comptador_senars}")
+print(f"La suma dels parells es: {suma_parells}")
+print(f"Nombre de nombres senars: {comptador_senars}")
